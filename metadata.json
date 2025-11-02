@@ -1,0 +1,5 @@
+{
+  "name": "Personality Development Assessment",
+  "description": "An AI-powered tool that provides personality development insights based on professional profile data and LinkedIn URL, leveraging organizational behavior theories.",
+  "requestFramePermissions": []
+}
